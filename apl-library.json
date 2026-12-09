@@ -1,20 +1,20 @@
 {
-  "name": "oppulence_paperless_sdk",
-  "package": "oppulence-paperless-sdk",
-  "version": "1.0.0",
-  "title": "مكتبة oppulence_paperless_sdk — مكتبة simstudio للغة APL للغة APL",
-  "description": "مكتبة simstudio للغة APL. كلمات عربية للغة APL تلف حزمة simstudio.",
-  "entry": "oppulence_paperless_sdk_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "oppulence-paperless-sdk"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "oppulence_paperless_sdk"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-oppulence_paperless_sdk"
+ "name": "oppulence_paperless_sdk",
+ "package": "oppulence-paperless-sdk",
+ "version": "1.0.0",
+ "title": "مكتبة oppulence_paperless_sdk للغة APL",
+ "description": "مكتبة simstudio للغة APL. كلمات عربية للغة APL تلف حزمة simstudio.",
+ "entry": "oppulence_paperless_sdk_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "oppulence-paperless-sdk"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "oppulence_paperless_sdk"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-oppulence_paperless_sdk"
 }
