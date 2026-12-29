@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة oppulence_paperless_sdk للغة APL
 
 مكتبة simstudio للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `simstudio`.
